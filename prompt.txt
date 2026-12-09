@@ -1,0 +1,3 @@
+A Dog's One-Line Yelp Review
+
+Each entry is one short, funny Yelp review written by a dog about an everyday place, person or object, and a judge model compares reviews two at a time to find the funniest.
